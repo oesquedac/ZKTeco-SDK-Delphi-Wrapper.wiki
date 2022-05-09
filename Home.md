@@ -1,4 +1,4 @@
-# Welcome to the ZKTeco wiki!
+# Bienvenidos a la Wiki de ZKTeco SDK!
 
 ## Libreria para accesar Relojes ZKTeco
 
